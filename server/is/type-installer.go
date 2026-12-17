@@ -46,5 +46,5 @@ import (
 //	   "path": "/-/npm/v1/security/audits/quick"
 //	}
 func TypeInstaller(ctx *zoox.Context) (ok bool) {
-	return strings.StartsWith(ctx.UserAgent(), "typesInstaller/")
+	return strings.Contains(ctx.UserAgent(), "typesInstaller/")
 }
